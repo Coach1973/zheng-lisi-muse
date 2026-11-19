@@ -31,6 +31,7 @@ h3{font-size:26px;line-height:1.45}
 /* nav */
 nav{position:sticky;top:0;z-index:50;background:rgba(11,10,20,.9);border-bottom:2px solid rgba(255,45,85,.6);backdrop-filter:blur(8px)}
 nav .wrap{display:flex;align-items:center;gap:22px;height:66px;overflow:hidden}
+nav a.brand{color:inherit;text-decoration:none;cursor:pointer}
 nav .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;white-space:nowrap}
 nav .brand i{font-style:normal;font-size:20px;background:var(--live);color:#fff;padding:0 10px;border-radius:4px;letter-spacing:.1em;animation:blink 1.6s infinite}
 nav ul{display:flex;gap:20px;list-style:none;margin-left:auto}
@@ -60,7 +61,7 @@ nav ul a:hover{color:var(--cyan)}
 @keyframes spin{to{transform:rotate(360deg)}}
 .phone{position:relative;width:min(340px,78%);background:#111;border-radius:40px;padding:12px;box-shadow:0 0 0 3px #333,0 30px 80px rgba(0,0,0,.7);z-index:2}
 .phone .scr{position:relative;border-radius:30px;overflow:hidden;background:#222}
-.phone img{width:100%;aspect-ratio:9/14;object-fit:cover;object-position:60% 40%}
+.phone img{width:100%;aspect-ratio:9/14;object-fit:cover;object-position:50% 40%}
 .phone .top{position:absolute;left:14px;right:14px;top:14px;display:flex;justify-content:space-between;align-items:center;z-index:2}
 .phone .top b{font-size:20px;background:var(--live);color:#fff;padding:0 10px;border-radius:6px;letter-spacing:.1em}
 .phone .top em{font-style:normal;font-size:20px;background:rgba(0,0,0,.55);color:#fff;padding:0 10px;border-radius:6px}
@@ -199,6 +200,9 @@ nav ul a:hover{color:var(--cyan)}
 .ct .cb{margin-top:6px;align-self:flex-start;display:inline-block;text-decoration:none;font-size:20px;font-weight:700;padding:8px 20px;border-radius:30px;background:var(--live);color:#fff}
 .ct .cb:hover{background:var(--live2)}
 footer{background:#06050c;color:#cfc8ea;font-size:20px;padding:32px 0;text-align:center;line-height:1.8}
+footer .foot-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:22px}
+footer .foot-links span,footer .foot-links a{font-size:20px;font-weight:700;color:#fff;border:2px solid rgba(255,255,255,.4);border-radius:999px;padding:10px 22px;text-decoration:none;line-height:1.5}
+footer .foot-links a:hover{border-color:var(--cyan);color:var(--cyan)}
 /* reveal */
 .js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
 .js .rv.in{opacity:1;transform:none}
@@ -242,7 +246,7 @@ footer{background:#06050c;color:#cfc8ea;font-size:20px;padding:32px 0;text-align
 </style>
 </head>
 <body>
-<nav><div class="wrap"><span class="brand"><i>LIVE</i>鄭儷絲 Christian</span><ul><li><a href="#channels">媒體履歷</a></li><li><a href="#paper">總編輯</a></li><li><a href="#radio">廣播</a></li><li><a href="#works">協會推動</a></li><li><a href="#media">媒體</a></li><li><a href="#photos">照片</a></li><li><a href="#contact">聯絡</a></li></ul></div></nav>
+<nav><div class="wrap"><a class="brand" id="brandTop" href="#"><i>LIVE</i>鄭儷絲 Christian</a><ul><li><a href="#channels">媒體履歷</a></li><li><a href="#paper">總編輯</a></li><li><a href="#radio">廣播</a></li><li><a href="#works">協會推動</a></li><li><a href="#media">媒體</a></li><li><a href="#photos">照片</a></li><li><a href="#contact">聯絡</a></li></ul></div></nav>
 
 <header class="hero" id="top">
  <div class="hero-bg" aria-hidden="true"></div>
@@ -258,7 +262,7 @@ footer{background:#06050c;color:#cfc8ea;font-size:20px;padding:32px 0;text-align
   </div>
   <div class="stage rv in">
    <div class="halo" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div>
-   <figure class="phone"><div class="scr"><div class="top"><b>● LIVE</b><em>中華網紅協會</em></div><img src="images/R07.webp" alt="2025 臺北網紅節現場，鄭儷絲在主背板前" width="861" height="1340" fetchpriority="high" loading="eager" decoding="async"><figcaption>2025 臺北網紅節現場，鄭儷絲在主背板前</figcaption><div class="hearts" aria-hidden="true"><i>♥</i><i>♥</i><i>♥</i></div></div></figure>
+   <figure class="phone"><div class="scr"><div class="top"><b>● LIVE</b><em>中華網紅協會</em></div><img src="images/R01.webp" alt="鄭儷絲正面照" width="938" height="938" fetchpriority="high" loading="eager" decoding="async"><figcaption>鄭儷絲（報新聞專訪配圖 2021-06-23）</figcaption><div class="hearts" aria-hidden="true"><i>♥</i><i>♥</i><i>♥</i></div></div></figure>
   </div>
  </div>
  <span class="ai hbg">背景：直播間 AI 示意</span>
@@ -387,7 +391,7 @@ footer{background:#06050c;color:#cfc8ea;font-size:20px;padding:32px 0;text-align
  </div>
 </section>
 
-<footer><div class="wrap">鄭儷絲 Christian 個人品牌頁｜資料整理自本人提供的經歷與公開報導，本人審閱前一律以報導原文為準。<br>標示「AI 示意」的圖片是生成插畫，不是實景照片；真實照片的出處寫在各張圖說裡。</div></footer>
+<footer><div class="wrap"><div class="foot-links"><span>本網頁由 MUSE AI 製作</span><a href="https://www.bymyway.com/" target="_blank" rel="noopener">出品人 大樹教練</a><a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">友善連結 榮樹下</a><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></div>鄭儷絲 Christian 個人品牌頁｜資料整理自本人提供的經歷與公開報導，本人審閱前一律以報導原文為準。<br>標示「AI 示意」的圖片是生成插畫，不是實景照片；真實照片的出處寫在各張圖說裡。</div></footer>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="照片放大"><button type="button" id="lbx">關閉</button><img id="lbi" alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><p id="lbc"></p></div>
 
@@ -403,6 +407,9 @@ const LB=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=do
 document.querySelectorAll('.pw button').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');lbi.src=i.src;lbi.alt=i.alt;lbc.textContent=b.parentElement.querySelector('figcaption').textContent;LB.classList.add('on')}));
 document.getElementById('lbx').onclick=()=>LB.classList.remove('on');LB.onclick=e=>{if(e.target===LB)LB.classList.remove('on')};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')LB.classList.remove('on')});
+</script>
+<script>
+(function(){var b=document.getElementById("brandTop");if(!b)return;b.addEventListener("click",function(e){e.preventDefault();window.scrollTo({top:0,behavior:"smooth"});setTimeout(function(){if(window.scrollY>2)window.scrollTo({top:0,behavior:"instant"})},700)})})();
 </script>
 </body>
 </html>
